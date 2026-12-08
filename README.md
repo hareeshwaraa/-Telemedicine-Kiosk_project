@@ -5,11 +5,13 @@ Rural India lacks doctors, diagnostic facilities, and reliable internet. Existin
 🚀 Features
 Multilingual Support: Speech recognition API allows users to interact in their preferred language.
 AI-Based Symptom Prediction: Utilizes BERT and Naïve Bayes models to assess symptoms and predict potential diseases.
+
 🛠️ Tech Stack
 AI & ML: BERT, Naïve Bayes, Scikit-learn
 Backend: Flask, Python 3.11.4, SQL
 Frontend: HTML, CSS, JavaScript
 Speech Processing: Google Speech-to-Text API
+
 🎯 Challenges & Considerations
 Handling multiple languages effectively for broader accessibility.
 Ensuring high accuracy in symptom predictions to minimize misdiagnosis.
